@@ -43,3 +43,7 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+
+## Advent of Code
+src/main/resources/small_input
+src/main/resource/input
