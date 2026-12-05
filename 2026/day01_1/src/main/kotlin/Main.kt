@@ -2,8 +2,8 @@ package org.tlarsen.adventofcode2026.day01.part1
 
 import java.io.File
 
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+//TIP This is my code to calculation the answer to the AOC 2026, Day 1, Part 1.
+// Compile, run, pass in the file as argument 0.
 fun main(args: Array<String>) {
     println("AOC 2026, Day 1, Part 1 starting!!!!")
     println("Details of problem are here: https://adventofcode.com/2026/day/1")
