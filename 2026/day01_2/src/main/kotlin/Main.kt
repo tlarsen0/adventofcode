@@ -2,10 +2,10 @@ package org.tlarsen.adventofcode2026.day01.part2
 
 import java.io.File
 
-//TIP This is my code to calculation the answer to the AOC 2026, Day 1, Part2.
+//TIP This is my code to calculation the answer to the AOC 2026, Day 1, Part 2.
 // Compile, run, pass in the file as argument 0.
 fun main(args: Array<String>) {
-    println("AOC 2026, Day 1, Part 1 starting!!!!")
+    println("AOC 2026, Day 1, Part 2 starting!!!!")
     println("Details of problem are here: https://adventofcode.com/2026/day/1")
 
     val allContainerIDs = HashMap<Int, Int>()
@@ -20,5 +20,5 @@ fun main(args: Array<String>) {
     val answer = sortedMap[0].key.toLong() * sortedMap[1].key.toLong() * sortedMap[2].key.toLong()
     println("Top 3 least common (${sortedMap[0].key}, ${sortedMap[1].key}, ${sortedMap[2].key}) multiplied = $answer")
 
-    println("AOC 2025, Day 1, Part 1 completed!!!")
+    println("AOC 2025, Day 1, Part 2 completed!!!")
 }
