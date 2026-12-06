@@ -6,7 +6,7 @@ import java.io.File
 // Compile, run, pass in the file as argument 0.
 fun main(args: Array<String>) {
     println("AOC 2026, Day 1, Part 2 starting!!!!")
-    println("Details of problem are here: https://adventofcode.com/2026/day/1")
+    println("Details of problem are here: https://adventofcode.com/2026/day/1#part2")
 
     val allContainerIDs = HashMap<Int, Int>()
 
